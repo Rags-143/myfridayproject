@@ -1,0 +1,4 @@
+git help
+git init
+git status
+git commit -m "my first commit"
