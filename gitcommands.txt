@@ -2,3 +2,11 @@ git help
 git init
 git status
 git commit -m "my first commit"
+git add *
+git log
+git reset Head file2.txt
+git checkout -- file2.txt
+
+git remote add origin https://github.com/Rags-143/myfridayproject.git
+git branch -M main
+git push -u origin main
